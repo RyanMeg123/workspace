@@ -1,0 +1,6 @@
+{
+  "OpenAI": ["Open AI", "openai", "OpenAi"],
+  "ChatGPT": ["chatgpt", "Chat GPT", "chat GPT"],
+  "Notion": ["notion"],
+  "抖音": ["douyin", "TikTok"]
+}
